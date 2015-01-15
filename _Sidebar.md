@@ -1,13 +1,11 @@
-###  [[Home]]
+* [[Home]]
 
-**Getting started**
+* [[Getting started]]
 
-**How it works**
+* [[How it works]]
 
-**How to use**
+* [[How to use]]
 
-* [[Configuration]]
+* [[Troubleshooting]]
 
-**Troubleshooting**
-
-**I want to help!**
+* [[I want to help!]]
