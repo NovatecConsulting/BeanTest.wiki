@@ -3,7 +3,7 @@ This section makes you quickly comfortable with the concepts and the API design 
 ## Requirements
 
 * Minimum JDK 6
-* Maven 3
+* Maven 2
 
 ## Getting Binaries
 
