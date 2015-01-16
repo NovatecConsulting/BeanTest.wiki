@@ -4,7 +4,7 @@ This section contains reappearing problems altogether with a solution for it.
 
 Due to the nature of usual Java EE applications, you might have some bean configurations e.g. @Remote view bean, which are normally provided by a Java EE application server. This causes a 'UnsatisfiedResolutionException' during the execution of the Beantests.
 
-**Note: import statements are intentionally left.**
+**Note: Import statements are intentionally left.**
 
 **Example** 
 
