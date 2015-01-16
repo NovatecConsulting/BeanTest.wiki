@@ -2,8 +2,8 @@ This section makes you quickly comfortable with the concepts and the API design 
 
 ## Requirements
 
-* Minimum JDK 6
-* Maven 2
+* Minimum [JDK 6](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [Maven 3](http://maven.apache.org/download.cgi)
 
 ## Getting Binaries
 
