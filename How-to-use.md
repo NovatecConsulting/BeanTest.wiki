@@ -13,7 +13,7 @@ public class MockProvider {
 }
 ```
 
-### Testing the persistence layer altogether with BeanValidation
+### Testing the persistence layer (JPQL Queries, Bean Validation constraints)
 
 
 
