@@ -1,6 +1,6 @@
 This page contains a list of various testing scenarios implemented with CDI BeanTesting.
 
-**Note: Importstatements are intentionally missing.**
+**Note: Import statements are intentionally missing.**
 
 ### Provide a mock instance
 
