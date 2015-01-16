@@ -1,4 +1,3 @@
-Just fork.
 
 **TODO**
 * refer to the get started section
