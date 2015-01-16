@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Roadmap]]
+* [[Release notes]]
 * [[Getting started]]
 * [[How it works]]
 * [[How to use]]
