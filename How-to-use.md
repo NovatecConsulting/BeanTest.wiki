@@ -93,3 +93,54 @@ public void business_service_call_should_invoke_surrounding_interceptors() {
 ```
 ### Testing services backed by CDI Events
 
+Imagine you have a business service 'RegistrationService' which handles the registration of new users in a system. As part of the functional requirement the service sends a confirmation email to newly registered users. Therefor the service uses an another service called 'MessagingService', which actually sends the confirmation mail to the user.  
+Technically 'RegistrationService' fires a domain-specific CDI Event in order to inform potentially interested components about the new registration in the system. In this example it is called 'RegistrationObserver'.  
+So the interesting test object here is the successful CDI event-based activation of the observer component. Furthermore as already explained in the first item 'Provide a mock instance', CDI BeanTesting allows to mock certain components in order to abstract the testing level. In our example we don´t want to test if 'MessagingService' actually sent a confirmation mail to the user, because this would exceed significantly the test execution time respectively it is at least hard to determine if the user actually received the confirmation mail.
+
+**Sample service and CDI event/observer components**
+```java
+public class RegistrationEvent {
+  User user;
+
+  public RegistrationEvent(User user) {
+    this.user = user;
+  }
+}
+
+public class RegistrationService {
+  @Inject Event<RegistrationEvent> registrationEvent;
+
+  public void register(User user) {
+     ***
+     registrationEvent.fire(new RegistrationEvent(user));
+     ***
+  }
+}
+
+public class RegistrationObserver {
+
+  @Inject MessagingService messagingService;
+
+  public void onUserRegistration(@Observes RegistrationEvent event) {
+    messagingService.sendEmail(event.getUser().getEmail());
+  }
+}
+
+public class MessagingService {***}
+
+```
+
+**Testing the CDI event-based service using a mock instance**
+```java
+public class MockProvider {
+  @Produces final static MessagingService service = mock(MessagingService.class);
+}
+
+@Test
+public when_new_user_registrates_registration_event_should_be_fired() {
+  RegistrationService service = getBean(RegistrationService.class);
+  service.register(new User("a@b");
+  verify(MockProvider.service).sendEmail("a@b");
+}
+
+````
