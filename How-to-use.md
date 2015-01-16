@@ -99,6 +99,8 @@ So the interesting test object here is the successful CDI event-based activation
 
 **Sample service and CDI event/observer components**
 ```java
+public class User {***}
+
 public class RegistrationEvent {
   User user;
 
