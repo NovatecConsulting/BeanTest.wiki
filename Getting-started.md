@@ -39,7 +39,7 @@ There are just a few things which need be to configured.
 3. Create a persistence unit called "beanTestPU" in the created persistence.xml file.
 
 ## Write a CDI Beantest
-**Note: import statements are intentionally left**
+**Note: Import statements are intentionally left**
 
 First things first, lets create a simple component:
 
