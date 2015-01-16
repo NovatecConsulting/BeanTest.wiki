@@ -1,5 +1,10 @@
 This section makes you quickly comfortable with the concepts and the API design of CDI BeanTesting.
 
+## Requirements
+
+* Minimum JDK 6
+* Maven 3
+
 ## Getting Binaries
 
 In order to add CDI BeanTesting to a Maven-based project, put the following snippets to your pom.xml file
