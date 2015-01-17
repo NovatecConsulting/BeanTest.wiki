@@ -95,6 +95,7 @@ public void business_service_call_should_invoke_surrounding_interceptors() {
 
 Imagine you have a business service 'RegistrationService' which handles the registration of new users in a system. As part of the functional requirement the service sends a confirmation email to newly registered users. Therefor the service uses an another service called 'MessagingService', which actually sends the confirmation mail to the user.  
 Technically 'RegistrationService' triggers a domain-specific CDI Event in order to inform potentially interested components about the new registration in the system. In this example the component is called 'RegistrationObserver'.  
+
 So the interesting test object here is the successful CDI event-based activation of the observer component. Furthermore as already explained in the first item 'Provide a mock instance', CDI BeanTesting allows to mock certain components in the test environment in order to abstract the testing level. In our example we don´t want to test if the 'MessagingService' actually sent a confirmation mail to the user, because this would significantly exceed the test execution time respectively it is at least hard to determine if the user actually received the confirmation mail.
 
 **Sample service and CDI event/observer components**
