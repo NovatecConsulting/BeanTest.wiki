@@ -16,7 +16,7 @@ public class MockProvider {
 ### Testing the persistence layer (JPQL queries & Bean Validation constraints)
 
 How many times you simply wanted to test if a update in a JPQL query or custom defined BeanValidation constraint worked out as expected? That´s history now. With the help of CDI BeanTesting you can instantly (approx. unit test feedback level) test your changes. Better yet, now you can practise TDD, while developing Java EE applications!  
-CDI BeanTesting already provides out-of-the-box transaction handling and Bean Validation functionalities.
+CDI BeanTesting already provides out of the box transaction handling and Bean Validation functionalities.
 
 **Sample entity definition including a Bean Validation constraint**
 
