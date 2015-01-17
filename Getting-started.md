@@ -27,7 +27,7 @@ CDI BeanTesting Dependency
       <scope>test</scope>
     </dependency>
 ```
-Alternatively binaries can also be found at
+Alternatively, binaries can also be found at
 <http://repository.novatec-gmbh.de/content/repositories/novatec/info/novatec/bean-test/>
 
 ## Configuration
@@ -41,7 +41,7 @@ There are just a few things which need be to configured.
 ## Write a CDI Beantest
 **Note: Import statements are intentionally missing.**
 
-First things first, lets create a simple component:
+First things first. Lets create a simple component:
 
 ```java
 public class ServiceOfWisdom {
@@ -77,6 +77,6 @@ You can either run the test as commonly practised in your favourite IDE as a nor
 
 ## Debug the test
 
-CDI BeanTesting allows straightforward debugging functionality. 
+CDI BeanTesting provides straightforward debugging functionality. 
 
 ![](http://i.imgur.com/wvwGMYq.png)
