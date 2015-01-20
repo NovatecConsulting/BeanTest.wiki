@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Roadmap]]
 * [[Release notes]]
-* [[Getting started]]
+* [[Quick Start]]
 * [[How it works]]
 * [[How to use]]
 * [[Troubleshooting]]
