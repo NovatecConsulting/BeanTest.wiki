@@ -4,7 +4,7 @@ This page contains a list of various testing scenarios implemented with CDI Bean
 
 ### Provide a mock instance in the test environment
 
-As already described in the [Getting started](https://github.com/NovaTecConsulting/BeanTest/wiki/Getting-started) section, depending on your project configuration it could occur that certain bean definitions are not directly injectable by the CDI BeanContainer e.g. @Remote view beans.
+As already described in the [Getting started](https://github.com/NovaTecConsulting/BeanTest/wiki/Quick-Start) section, depending on your project configuration it could occur that certain bean definitions are not directly injectable by the CDI BeanContainer e.g. @Remote view beans.
 For that purpose you can provide mock instances via CDI producer methods/fields for a successful test execution. This technique is also useful if you want to test only a certain number of components.
 
 ```java
