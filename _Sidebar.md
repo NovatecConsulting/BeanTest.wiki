@@ -6,3 +6,4 @@
 * [[How to use]]
 * [[Troubleshooting]]
 * [[Feedback and contribution]]
+* [[FAQ]]
